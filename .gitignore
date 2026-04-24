@@ -1,0 +1,16 @@
+# rust shit.
+/target/
+
+# my local SDKs and shit.
+/raylib_5.5/
+/raylib_showcase/
+/vscode-zito/
+/lib/
+
+# docs are not ready yet
+docs.md
+
+# build shit.
+/*.exe
+/*.pdb
+*.zito-notes.txt
